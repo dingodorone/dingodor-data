@@ -241,76 +241,6 @@
     "url": "https://s.click.aliexpress.com/e/_c30SBTPL"
   },
   {
-    "code": "FRCS02",
-    "shop": "AliExpress",
-    "brand": "AliExpress",
-    "desc": "2 € de réduction dès 19 € d’achat",
-    "countries": [
-      "🇫🇷"
-    ],
-    "starts": "2026-12-07",
-    "expires": "2026-12-13",
-    "featured": true,
-    "note": "France — valable du 7 au 13 décembre 2026 à 23 h 59 (CET).",
-    "url": "https://s.click.aliexpress.com/e/_c30SBTPL"
-  },
-  {
-    "code": "FRCS05",
-    "shop": "AliExpress",
-    "brand": "AliExpress",
-    "desc": "5 € de réduction dès 45 € d’achat",
-    "countries": [
-      "🇫🇷"
-    ],
-    "starts": "2026-12-07",
-    "expires": "2026-12-13",
-    "featured": true,
-    "note": "France — valable du 7 au 13 décembre 2026 à 23 h 59 (CET).",
-    "url": "https://s.click.aliexpress.com/e/_c30SBTPL"
-  },
-  {
-    "code": "FRCS10",
-    "shop": "AliExpress",
-    "brand": "AliExpress",
-    "desc": "10 € de réduction dès 89 € d’achat",
-    "countries": [
-      "🇫🇷"
-    ],
-    "starts": "2026-12-07",
-    "expires": "2026-12-13",
-    "featured": true,
-    "note": "France — valable du 7 au 13 décembre 2026 à 23 h 59 (CET).",
-    "url": "https://s.click.aliexpress.com/e/_c30SBTPL"
-  },
-  {
-    "code": "FRCS15",
-    "shop": "AliExpress",
-    "brand": "AliExpress",
-    "desc": "15 € de réduction dès 139 € d’achat",
-    "countries": [
-      "🇫🇷"
-    ],
-    "starts": "2026-12-07",
-    "expires": "2026-12-13",
-    "featured": true,
-    "note": "France — valable du 7 au 13 décembre 2026 à 23 h 59 (CET).",
-    "url": "https://s.click.aliexpress.com/e/_c30SBTPL"
-  },
-  {
-    "code": "FRCS25",
-    "shop": "AliExpress",
-    "brand": "AliExpress",
-    "desc": "25 € de réduction dès 225 € d’achat",
-    "countries": [
-      "🇫🇷"
-    ],
-    "starts": "2026-12-07",
-    "expires": "2026-12-13",
-    "featured": true,
-    "note": "France — valable du 7 au 13 décembre 2026 à 23 h 59 (CET).",
-    "url": "https://s.click.aliexpress.com/e/_c30SBTPL"
-  },
-  {
     "code": "BGc06549",
     "shop": "Banggood",
     "brand": "Banggood",
@@ -999,5 +929,103 @@
     "url": "https://fr.geekbuying.com/item/JIMMY-H10-Flex-Aspirateur-main-sans-fil-245AW-10000277.html?idev_id=1151",
     "expires": "2027-02-22",
     "note": "Valable jusqu’au 2027-02-22 (entrepôt MSPLGRL)"
+  },
+  {
+    "code": "FRLD02",
+    "shop": "AliExpress",
+    "brand": "AliExpress",
+    "desc": "2 € de réduction dès 19 € d’achat",
+    "countries": [
+      "🇫🇷"
+    ],
+    "starts": "2027-01-01",
+    "expires": "2027-01-07",
+    "featured": true,
+    "note": "France — valable du 1er au 7 janvier 2027 à 23 h 59 (CET).",
+    "url": "https://s.click.aliexpress.com/e/_dWYns76"
+  },
+  {
+    "code": "FRLD05",
+    "shop": "AliExpress",
+    "brand": "AliExpress",
+    "desc": "5 € de réduction dès 45 € d’achat",
+    "countries": [
+      "🇫🇷"
+    ],
+    "starts": "2027-01-01",
+    "expires": "2027-01-07",
+    "featured": true,
+    "note": "France — valable du 1er au 7 janvier 2027 à 23 h 59 (CET).",
+    "url": "https://s.click.aliexpress.com/e/_dWYns76"
+  },
+  {
+    "code": "FRLD07",
+    "shop": "AliExpress",
+    "brand": "AliExpress",
+    "desc": "7 € de réduction dès 79 € d’achat",
+    "countries": [
+      "🇫🇷"
+    ],
+    "starts": "2027-01-01",
+    "expires": "2027-01-07",
+    "featured": true,
+    "note": "France — valable du 1er au 7 janvier 2027 à 23 h 59 (CET).",
+    "url": "https://s.click.aliexpress.com/e/_dWYns76"
+  },
+  {
+    "code": "FRLD15",
+    "shop": "AliExpress",
+    "brand": "AliExpress",
+    "desc": "15 € de réduction dès 149 € d’achat",
+    "countries": [
+      "🇫🇷"
+    ],
+    "starts": "2027-01-01",
+    "expires": "2027-01-07",
+    "featured": true,
+    "note": "France — valable du 1er au 7 janvier 2027 à 23 h 59 (CET).",
+    "url": "https://s.click.aliexpress.com/e/_dWYns76"
+  },
+  {
+    "code": "FRLD26",
+    "shop": "AliExpress",
+    "brand": "AliExpress",
+    "desc": "26 € de réduction dès 239 € d’achat",
+    "countries": [
+      "🇫🇷"
+    ],
+    "starts": "2027-01-01",
+    "expires": "2027-01-07",
+    "featured": true,
+    "note": "France — valable du 1er au 7 janvier 2027 à 23 h 59 (CET).",
+    "url": "https://s.click.aliexpress.com/e/_dWYns76"
+  },
+  {
+    "code": "FRLD40",
+    "shop": "AliExpress",
+    "brand": "AliExpress",
+    "desc": "40 € de réduction dès 369 € d’achat",
+    "countries": [
+      "🇫🇷"
+    ],
+    "starts": "2027-01-01",
+    "expires": "2027-01-07",
+    "featured": true,
+    "note": "France — valable du 1er au 7 janvier 2027 à 23 h 59 (CET).",
+    "url": "https://s.click.aliexpress.com/e/_dWYns76"
+  },
+  {
+    "code": "FRLD46",
+    "shop": "AliExpress",
+    "brand": "AliExpress",
+    "desc": "46 € de réduction dès 459 € d’achat",
+    "countries": [
+      "🇫🇷"
+    ],
+    "starts": "2027-01-01",
+    "expires": "2027-01-07",
+    "featured": true,
+    "note": "France — valable du 1er au 7 janvier 2027 à 23 h 59 (CET).",
+    "url": "https://s.click.aliexpress.com/e/_dWYns76"
   }
 ]
